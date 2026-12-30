@@ -1,6 +1,6 @@
 # Hi, I'm Tejal Shirsath 👋
 
-### AI/ML and Full-Stack Developer
+### Software Developer
 
 🌐 https://portfolio-git-main-tejal-code-tech.vercel.app/
 
