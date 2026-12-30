@@ -2,7 +2,7 @@
 
 ### AI/ML and Full-Stack Developer
 
-🌐 https://myportfolio-tan-phi-20.vercel.app/
+🌐 https://portfolio-git-main-tejal-code-tech.vercel.app/
 
 I am an IT graduate interested in Web Development,
 Artificial Intelligence and Machine Learning.
