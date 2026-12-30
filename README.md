@@ -2,7 +2,7 @@
 
 ### Software Developer
 
-🌐 https://portfolio-git-main-tejal-code-tech.vercel.app/
+🌐 https://myportfolio-tejal.vercel.app/
 
 I am an IT graduate interested in Full Stack Development, Mobile App Development, 
 Artificial Intelligence and Machine Learning.
