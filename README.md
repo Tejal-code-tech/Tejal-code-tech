@@ -4,7 +4,7 @@
 
 🌐 https://portfolio-git-main-tejal-code-tech.vercel.app/
 
-I am an IT graduate interested in Full Stack Development, Mobile App Development
+I am an IT graduate interested in Full Stack Development, Mobile App Development, 
 Artificial Intelligence and Machine Learning.
 
 ### Technical Skills
